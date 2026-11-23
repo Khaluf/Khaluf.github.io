@@ -12,7 +12,7 @@
     "2023": 128,
     "2024": 92,
     "2025": 89,
-    "2026": 103
+    "2026": 107
   },
   "pubs_per_year": {
     "2009": 1,
@@ -31,14 +31,14 @@
     "2023": 4,
     "2024": 7,
     "2025": 6,
-    "2026": 13
+    "2026": 14
   },
-  "citations": 992,
-  "citations_since": 650,
+  "citations": 996,
+  "citations_since": 654,
   "h_index": 18,
   "h_index_since": 14,
   "i10_index": 31,
-  "i10_index_since": 21,
+  "i10_index_since": 22,
   "since": 2021,
-  "updated": "2026-11-16"
+  "updated": "2026-11-23"
 }
